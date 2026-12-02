@@ -260,7 +260,7 @@ Go to **Table Editor → portfolio_comments → Enable Realtime**.
 
 ```sql
 INSERT INTO public.profiles (id, username, role)
-VALUES ('USER_UUID', 'titan', 'admingg');
+VALUES ('USER_UUID', 'admin', 'admin');
 ```
 
 ### 7. Run Locally
